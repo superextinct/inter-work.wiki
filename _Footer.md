@@ -1,2 +1,2 @@
-<small>[Inter Work Font](https://interworkfont.co) by [Rasmus Andersson](https://rsms.me) and [Niklas Sonnenschein](https://niklassonnenschein.de)</small>
+<small>[Inter Work Font](https://interworkfont.co) by [Rasmus Andersson](https://rsms.me) and [Niklas Sonnenschein](https://niklassonnenschein.de)</small><br>
 <small>Inter Work is a typeface for Creative & Co-Working Spaces.</small>
