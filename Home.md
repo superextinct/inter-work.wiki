@@ -1,4 +1,4 @@
-#Welcome to the Inter Work Wiki
+# Welcome to the Inter Work Wiki
 
 This wiki aims to keep track of goals and a visual system that is being created. Alongside the [Inter Work Website](https://interworkfont.co), this should act as a reference for designers and developers.
 
